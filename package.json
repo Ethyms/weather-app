@@ -1,0 +1,9 @@
+{
+  "name": "corso-ai-ai-swe-03",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "serve": "python -m http.server 8000"
+  }
+}
